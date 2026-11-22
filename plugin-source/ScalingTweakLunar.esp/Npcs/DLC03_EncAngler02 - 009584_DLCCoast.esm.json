@@ -21,10 +21,10 @@
   "UseTemplateActors": "3892",
   "Factions": [
     {
-      "Faction": "022B31:Fallout4.esm"
+      "Faction": "00958A:DLCCoast.esm"
     },
     {
-      "Faction": "00958A:DLCCoast.esm"
+      "Faction": "022B31:Fallout4.esm"
     }
   ],
   "DeathItem": "00958B:DLCCoast.esm",

@@ -43,8 +43,8 @@
   },
   "Race": "00C606:DLCNukaWorld.esm",
   "ActorEffect": [
-    "21C007:Fallout4.esm",
-    "057073:DLCNukaWorld.esm"
+    "057073:DLCNukaWorld.esm",
+    "21C007:Fallout4.esm"
   ],
   "Skin": "03B8A5:DLCNukaWorld.esm",
   "AttackRace": "01D810:Fallout4.esm",

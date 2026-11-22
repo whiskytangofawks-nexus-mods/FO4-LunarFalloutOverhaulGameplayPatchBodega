@@ -1,0 +1,36 @@
+{
+  "ModKey": "Lunar - SCM.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Merge Plugins Script v1.9",
+    "Description": "Merged Plugin:\r\n  LunarPlus-CookingConsistencyPatch.esp\r\n  Temp.esp",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "SCM.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

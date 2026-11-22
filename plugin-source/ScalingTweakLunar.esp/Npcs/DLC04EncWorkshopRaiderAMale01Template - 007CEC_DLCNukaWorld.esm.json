@@ -19,18 +19,18 @@
   "DispositionBase": 35,
   "Factions": [
     {
+      "Faction": "007CE9:DLCNukaWorld.esm"
+    },
+    {
+      "Faction": "0143EE:DLCNukaWorld.esm"
+    },
+    {
       "Faction": "062555:Fallout4.esm",
       "Rank": -1
     },
     {
       "Faction": "062556:Fallout4.esm",
       "Rank": -1
-    },
-    {
-      "Faction": "007CE9:DLCNukaWorld.esm"
-    },
-    {
-      "Faction": "0143EE:DLCNukaWorld.esm"
     }
   ],
   "Voice": "007CEE:DLCNukaWorld.esm",

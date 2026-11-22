@@ -1,0 +1,28 @@
+{
+  "ModKey": "Lunar - CommunityFixesMerged.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Unofficial Fallout 4 Patch.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "community fixes merged.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

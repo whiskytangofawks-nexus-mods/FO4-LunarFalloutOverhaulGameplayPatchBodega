@@ -1,0 +1,45 @@
+{
+  "ModKey": "Lunar - UFO4.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Mator Smash v1.0.2.0",
+    "Description": "Smashed patch:\r\nUnofficial Fallout 4 Patch.esp\r\nLunarFalloutOverhaul.esp\r\n",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCRobot.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCworkshop02.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Unofficial Fallout 4 Patch.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      }
+    ],
+    "INCC": 0
+  }
+}

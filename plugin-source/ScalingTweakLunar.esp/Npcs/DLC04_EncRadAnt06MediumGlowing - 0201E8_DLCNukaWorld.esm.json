@@ -21,6 +21,12 @@
   "UseTemplateActors": "7980",
   "Factions": [
     {
+      "Faction": "0431BC:DLCNukaWorld.esm"
+    },
+    {
+      "Faction": "04B063:DLCNukaWorld.esm"
+    },
+    {
       "Faction": "022B31:Fallout4.esm"
     },
     {
@@ -28,12 +34,6 @@
     },
     {
       "Faction": "0EDCE1:Fallout4.esm"
-    },
-    {
-      "Faction": "0431BC:DLCNukaWorld.esm"
-    },
-    {
-      "Faction": "04B063:DLCNukaWorld.esm"
     }
   ],
   "DeathItem": "0138F0:DLCNukaWorld.esm",
@@ -51,8 +51,8 @@
   },
   "Race": "00CE5E:DLCNukaWorld.esm",
   "ActorEffect": [
-    "21C007:Fallout4.esm",
-    "057072:DLCNukaWorld.esm"
+    "057072:DLCNukaWorld.esm",
+    "21C007:Fallout4.esm"
   ],
   "Skin": "03B49F:DLCNukaWorld.esm",
   "AttackRace": "00CE5E:DLCNukaWorld.esm",

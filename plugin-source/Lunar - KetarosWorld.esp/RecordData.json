@@ -1,0 +1,24 @@
+{
+  "ModKey": "Lunar - KetarosWorld.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "Ketaros_World.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

@@ -11,27 +11,8 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
-        "Name": "workshopnpcscript",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCountsForPopulation"
-          }
-        ]
-      },
-      {
         "Name": "CompanionMod:AAACombatStyle",
         "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "LongRange",
-            "Object": "000800:Lunar - EverybodiesBestFriend.esp"
-          },
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "Health",
@@ -44,19 +25,29 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ShortRange",
-            "Object": "000801:Lunar - EverybodiesBestFriend.esp"
+            "Name": "LongRange",
+            "Object": "000800:Lunar - EverybodiesBestFriend.esp"
           },
           {
             "MutagenObjectType": "ScriptFloatProperty",
             "Name": "LowHealth",
             "Data": 0.3
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ShortRange",
+            "Object": "000801:Lunar - EverybodiesBestFriend.esp"
           }
         ]
       },
       {
         "Name": "dogmeatactorscript",
         "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CurrentCompanionFaction",
+            "Object": "023C01:Fallout4.esm"
+          },
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "Dogmeat_Neutral_ToyShake",
@@ -71,11 +62,20 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "TeddyBear",
             "Object": "059B14:Fallout4.esm"
-          },
+          }
+        ]
+      },
+      {
+        "Name": "workshopnpcscript",
+        "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "CurrentCompanionFaction",
-            "Object": "023C01:Fallout4.esm"
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCountsForPopulation"
           }
         ]
       }

@@ -925,12 +925,6 @@
     },
     "Fragments": [
       {
-        "Stage": 100,
-        "Unknown2": 1,
-        "ScriptName": "DLC03:Fragments:Quests:QF_DLC03_CustomItemQuest_010316F1",
-        "FragmentName": "Fragment_Stage_0100_Item_00"
-      },
-      {
         "Stage": 1,
         "Unknown": 1,
         "Unknown2": 1,
@@ -990,6 +984,12 @@
         "Unknown2": 1,
         "ScriptName": "DLC03:Fragments:Quests:QF_DLC03_CustomItemQuest_010316F1",
         "FragmentName": "Fragment_Stage_0090_Item_00"
+      },
+      {
+        "Stage": 100,
+        "Unknown2": 1,
+        "ScriptName": "DLC03:Fragments:Quests:QF_DLC03_CustomItemQuest_010316F1",
+        "FragmentName": "Fragment_Stage_0100_Item_00"
       },
       {
         "Stage": 110,

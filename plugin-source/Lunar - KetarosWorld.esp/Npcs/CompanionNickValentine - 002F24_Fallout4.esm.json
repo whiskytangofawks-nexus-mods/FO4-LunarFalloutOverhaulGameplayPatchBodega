@@ -9,50 +9,41 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
-        "Name": "teleportactorscript",
+        "Name": "CompanionCrimeFactionHostilityScript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TeleportOutSpell",
-            "Object": "062BDB:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TeleportInSpell",
-            "Object": "062BDC:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "teleportInOnLoad"
+            "MutagenObjectType": "ScriptObjectListProperty",
+            "Name": "IgnoreSharedCrimeForAnyoneInTheseFactions",
+            "Objects": [
+              {
+                "Name": "",
+                "Object": "2495D0:Fallout4.esm"
+              },
+              {
+                "Name": "",
+                "Object": "2495CE:Fallout4.esm"
+              }
+            ]
           }
         ]
       },
       {
-        "Name": "workshopnpcscript",
+        "Name": "CompanionPowerArmorKeywordScript",
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
+            "Name": "isPowerArmorFrame",
+            "Object": "15503F:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bAllowCaravan",
-            "Data": true
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pAttachPassenger",
+            "Object": "1F9859:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bAllowMove",
-            "Data": true
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bApplyWorkshopOwnerFaction"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCommandable",
-            "Data": true
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pAttachSlot2",
+            "Object": "0FF18C:Fallout4.esm"
           }
         ]
       },
@@ -61,108 +52,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MQComplete",
-            "Object": "17D5B2:Fallout4.esm"
+            "Name": "CA_Event_Murder",
+            "Object": "04D8AB:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "LikesEvent",
-            "Object": "1716B5:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "IdleTopic",
-            "Object": "15FC3B:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "HatesEvent",
-            "Object": "1716B4:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Experience",
-            "Object": "0002C9:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "InfatuationThreshold",
-            "Object": "04B1C4:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "HomeLocation",
-            "Object": "003979:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TemporaryAngerLevel",
-            "Object": "02DA12:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DismissScene",
-            "Object": "14DD41:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptStructListProperty",
-            "Name": "TraitPreference_Array",
-            "Structs": [
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "Trait",
-                    "Object": "0A1B1E:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptBoolProperty",
-                    "Name": "Likes",
-                    "Data": true
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "Trait",
-                    "Object": "0A1B1F:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptBoolProperty",
-                    "Name": "Likes"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "Trait",
-                    "Object": "0A1B20:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptBoolProperty",
-                    "Name": "Likes",
-                    "Data": true
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "Trait",
-                    "Object": "0A1B21:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptBoolProperty",
-                    "Name": "Likes"
-                  }
-                ]
-              }
-            ]
+            "Name": "ConsideredMurderFactionList",
+            "Object": "24950C:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -171,43 +67,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "InfatuationPerkMessage",
-            "Object": "1D1213:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "InfatuationPerk",
-            "Object": "1E67BD:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "HasItemForPlayer",
-            "Object": "16FBC6:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "StartingThreshold",
-            "Object": "04B1C6:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "CA_Event_Murder",
-            "Object": "04D8AB:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectListProperty",
-            "Name": "KeywordsToAddWhileCurrentCompanion",
-            "Objects": [
-              {
-                "Name": "",
-                "Object": "0AD52A:Fallout4.esm"
-              }
-            ]
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ConsideredMurderFactionList",
-            "Object": "24950C:Fallout4.esm"
+            "Name": "DismissScene",
+            "Object": "14DD41:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptStructListProperty",
@@ -609,6 +470,115 @@
             ]
           },
           {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Experience",
+            "Object": "0002C9:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HasItemForPlayer",
+            "Object": "16FBC6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HatesEvent",
+            "Object": "1716B4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HomeLocation",
+            "Object": "003979:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IdleTopic",
+            "Object": "15FC3B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "InfatuationPerk",
+            "Object": "1E67BD:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "InfatuationPerkMessage",
+            "Object": "1D1213:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "InfatuationThreshold",
+            "Object": "04B1C4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectListProperty",
+            "Name": "KeywordsToAddWhileCurrentCompanion",
+            "Objects": [
+              {
+                "Name": "",
+                "Object": "0AD52A:Fallout4.esm"
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LikesEvent",
+            "Object": "1716B5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LovesEvent",
+            "Object": "1716B6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MQComplete",
+            "Object": "17D5B2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "MurderThreshold_Array",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "StageToSet",
+                    "Data": 600
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "QuestToSet",
+                    "Object": "0BBD98:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "QuestToSet",
+                    "Object": "0BBD98:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "StageToSet",
+                    "Data": 630
+                  },
+                  {
+                    "MutagenObjectType": "ScriptFloatProperty",
+                    "Name": "AffinityPenalty",
+                    "Data": -5000.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MurderToggle",
+            "Object": "24997D:Fallout4.esm"
+          },
+          {
             "MutagenObjectType": "ScriptObjectListProperty",
             "Name": "NotConsideredMurder_Array",
             "Objects": [
@@ -624,18 +594,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Tutorial",
-            "Object": "160147:Fallout4.esm"
+            "Name": "StartingThreshold",
+            "Object": "04B1C6:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MurderToggle",
-            "Object": "24997D:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "LovesEvent",
-            "Object": "1716B6:Fallout4.esm"
+            "Name": "TemporaryAngerLevel",
+            "Object": "02DA12:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptStructListProperty",
@@ -889,19 +854,19 @@
           },
           {
             "MutagenObjectType": "ScriptStructListProperty",
-            "Name": "MurderThreshold_Array",
+            "Name": "TraitPreference_Array",
             "Structs": [
               {
                 "Members": [
                   {
-                    "MutagenObjectType": "ScriptIntProperty",
-                    "Name": "StageToSet",
-                    "Data": 600
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "Trait",
+                    "Object": "0A1B1E:Fallout4.esm"
                   },
                   {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "QuestToSet",
-                    "Object": "0BBD98:Fallout4.esm"
+                    "MutagenObjectType": "ScriptBoolProperty",
+                    "Name": "Likes",
+                    "Data": true
                   }
                 ]
               },
@@ -909,61 +874,96 @@
                 "Members": [
                   {
                     "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "QuestToSet",
-                    "Object": "0BBD98:Fallout4.esm"
+                    "Name": "Trait",
+                    "Object": "0A1B1F:Fallout4.esm"
                   },
                   {
-                    "MutagenObjectType": "ScriptIntProperty",
-                    "Name": "StageToSet",
-                    "Data": 630
+                    "MutagenObjectType": "ScriptBoolProperty",
+                    "Name": "Likes"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "Trait",
+                    "Object": "0A1B20:Fallout4.esm"
                   },
                   {
-                    "MutagenObjectType": "ScriptFloatProperty",
-                    "Name": "AffinityPenalty",
-                    "Data": -5000.0
+                    "MutagenObjectType": "ScriptBoolProperty",
+                    "Name": "Likes",
+                    "Data": true
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "Trait",
+                    "Object": "0A1B21:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptBoolProperty",
+                    "Name": "Likes"
                   }
                 ]
               }
             ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Tutorial",
+            "Object": "160147:Fallout4.esm"
           }
         ]
       },
       {
-        "Name": "CompanionPowerArmorKeywordScript",
+        "Name": "teleportactorscript",
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pAttachSlot2",
-            "Object": "0FF18C:Fallout4.esm"
+            "Name": "TeleportInSpell",
+            "Object": "062BDC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pAttachPassenger",
-            "Object": "1F9859:Fallout4.esm"
+            "Name": "TeleportOutSpell",
+            "Object": "062BDB:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "isPowerArmorFrame",
-            "Object": "15503F:Fallout4.esm"
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "teleportInOnLoad"
           }
         ]
       },
       {
-        "Name": "CompanionCrimeFactionHostilityScript",
+        "Name": "workshopnpcscript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptObjectListProperty",
-            "Name": "IgnoreSharedCrimeForAnyoneInTheseFactions",
-            "Objects": [
-              {
-                "Name": "",
-                "Object": "2495D0:Fallout4.esm"
-              },
-              {
-                "Name": "",
-                "Object": "2495CE:Fallout4.esm"
-              }
-            ]
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bAllowCaravan",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bAllowMove",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bApplyWorkshopOwnerFaction"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCommandable",
+            "Data": true
           }
         ]
       }
@@ -1110,6 +1110,12 @@
   "Items": [
     {
       "Item": {
+        "Item": "049426:Ketaros_World.esp",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
         "Item": "2099DF:LunarFalloutOverhaul.esp",
         "Count": 1
       }
@@ -1118,12 +1124,6 @@
       "Item": {
         "Item": "30586D:LunarFalloutOverhaul.esp",
         "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "049426:Ketaros_World.esp",
-        "Count": 2
       }
     }
   ],
